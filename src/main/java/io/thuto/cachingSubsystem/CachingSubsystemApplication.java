@@ -28,7 +28,6 @@ public class CachingSubsystemApplication {
 		template.setKeySerializer(new StringRedisSerializer());
 		template.setHashKeySerializer(new StringRedisSerializer());
 
-		// Use GenericJackson2JsonRedisSerializer for values to handle Java objects
 		template.setValueSerializer(new GenericJackson2JsonRedisSerializer());
 		template.setHashValueSerializer(new GenericJackson2JsonRedisSerializer());
 
